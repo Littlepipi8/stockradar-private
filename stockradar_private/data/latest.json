@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-12-02T22:14:41.854109+00:00",
+  "generated_at": "2026-12-04T01:36:57.250309+00:00",
   "universe_size": 503,
-  "scanned": 502,
+  "scanned": 500,
   "failed": [
+    "AES",
+    "TECH",
     "VYLR"
   ],
   "proximity_pct": 2.0,
@@ -19,7 +21,7 @@
       "distance_pct": -1.11,
       "resistance_distance_pct": 18.87,
       "trendline": 3540.1,
-      "volume_ratio": 1.26,
+      "volume_ratio": 1.3,
       "signal": "SUPPORT BREAK"
     },
     {
@@ -55,7 +57,7 @@
       "distance_pct": 67.81,
       "resistance_distance_pct": 13.54,
       "trendline": 290.09,
-      "volume_ratio": 0.66,
+      "volume_ratio": 0.67,
       "signal": "TREND BREAK"
     },
     {
@@ -103,7 +105,7 @@
       "distance_pct": 4.68,
       "resistance_distance_pct": -1.81,
       "trendline": 63.05,
-      "volume_ratio": 0.9,
+      "volume_ratio": 0.91,
       "signal": "RESISTANCE BREAK"
     },
     {
@@ -235,7 +237,7 @@
       "distance_pct": 49.56,
       "resistance_distance_pct": -2.2,
       "trendline": 96.32,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.92,
       "signal": "RESISTANCE BREAK"
     },
     {
@@ -247,19 +249,7 @@
       "distance_pct": 50.95,
       "resistance_distance_pct": -1.34,
       "trendline": 203.85,
-      "volume_ratio": 0.87,
-      "signal": "RESISTANCE BREAK"
-    },
-    {
-      "ticker": "TECH",
-      "date": "2026-12-01",
-      "close": 72.99,
-      "support": 47.66,
-      "resistance": 72.19,
-      "distance_pct": 53.14,
-      "resistance_distance_pct": -1.11,
-      "trendline": 91.72,
-      "volume_ratio": 1.9,
+      "volume_ratio": 0.88,
       "signal": "RESISTANCE BREAK"
     },
     {
@@ -295,7 +285,7 @@
       "distance_pct": 0.06,
       "resistance_distance_pct": 8.07,
       "trendline": 223.66,
-      "volume_ratio": 0.52,
+      "volume_ratio": 0.53,
       "signal": "NEAR SUPPORT"
     },
     {
@@ -319,7 +309,7 @@
       "distance_pct": 0.1,
       "resistance_distance_pct": 13.81,
       "trendline": 20.83,
-      "volume_ratio": 0.79,
+      "volume_ratio": 0.8,
       "signal": "NEAR SUPPORT"
     },
     {
@@ -331,7 +321,7 @@
       "distance_pct": 0.14,
       "resistance_distance_pct": 8.83,
       "trendline": 62.34,
-      "volume_ratio": 0.95,
+      "volume_ratio": 0.98,
       "signal": "NEAR SUPPORT"
     },
     {
@@ -367,7 +357,7 @@
       "distance_pct": 0.56,
       "resistance_distance_pct": 15.54,
       "trendline": 228.13,
-      "volume_ratio": 1.04,
+      "volume_ratio": 1.05,
       "signal": "NEAR SUPPORT"
     },
     {
@@ -439,7 +429,7 @@
       "distance_pct": 1.07,
       "resistance_distance_pct": 3.75,
       "trendline": 170.33,
-      "volume_ratio": 0.72,
+      "volume_ratio": 0.86,
       "signal": "NEAR SUPPORT"
     },
     {
@@ -451,7 +441,7 @@
       "distance_pct": 1.1,
       "resistance_distance_pct": 19.45,
       "trendline": 133.1,
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.12,
       "signal": "NEAR SUPPORT"
     },
     {
@@ -463,7 +453,7 @@
       "distance_pct": 1.29,
       "resistance_distance_pct": 30.94,
       "trendline": 268.35,
-      "volume_ratio": 1.03,
+      "volume_ratio": 1.28,
       "signal": "NEAR SUPPORT"
     },
     {
@@ -559,7 +549,7 @@
       "distance_pct": 9.03,
       "resistance_distance_pct": 1.31,
       "trendline": 334.41,
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.09,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -571,7 +561,7 @@
       "distance_pct": 10.96,
       "resistance_distance_pct": 0.89,
       "trendline": 91.96,
-      "volume_ratio": 0.89,
+      "volume_ratio": 0.95,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -583,7 +573,7 @@
       "distance_pct": 13.07,
       "resistance_distance_pct": 0.44,
       "trendline": 264.11,
-      "volume_ratio": 0.88,
+      "volume_ratio": 0.92,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -595,7 +585,7 @@
       "distance_pct": 15.1,
       "resistance_distance_pct": 1.44,
       "trendline": 60.46,
-      "volume_ratio": 0.8,
+      "volume_ratio": 0.81,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -619,7 +609,7 @@
       "distance_pct": 16.97,
       "resistance_distance_pct": 0.55,
       "trendline": 64.83,
-      "volume_ratio": 0.9,
+      "volume_ratio": 0.91,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -631,7 +621,7 @@
       "distance_pct": 17.23,
       "resistance_distance_pct": 1.87,
       "trendline": 64.79,
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.8,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -643,7 +633,7 @@
       "distance_pct": 18.44,
       "resistance_distance_pct": 1.69,
       "trendline": 73.02,
-      "volume_ratio": 0.91,
+      "volume_ratio": 1.0,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -679,7 +669,7 @@
       "distance_pct": 20.04,
       "resistance_distance_pct": 0.95,
       "trendline": 28.6,
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.83,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -703,7 +693,7 @@
       "distance_pct": 20.61,
       "resistance_distance_pct": 1.85,
       "trendline": 82.78,
-      "volume_ratio": 0.79,
+      "volume_ratio": 0.81,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -763,7 +753,7 @@
       "distance_pct": 26.64,
       "resistance_distance_pct": 0.93,
       "trendline": 95.23,
-      "volume_ratio": 1.14,
+      "volume_ratio": 1.16,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -775,7 +765,7 @@
       "distance_pct": 27.03,
       "resistance_distance_pct": 1.21,
       "trendline": 60.15,
-      "volume_ratio": 0.87,
+      "volume_ratio": 1.0,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -871,7 +861,7 @@
       "distance_pct": 43.66,
       "resistance_distance_pct": 1.93,
       "trendline": 334.37,
-      "volume_ratio": 1.2,
+      "volume_ratio": 1.36,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -907,7 +897,7 @@
       "distance_pct": 46.78,
       "resistance_distance_pct": 1.88,
       "trendline": 380.82,
-      "volume_ratio": 0.76,
+      "volume_ratio": 0.77,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -919,7 +909,7 @@
       "distance_pct": 46.82,
       "resistance_distance_pct": 1.99,
       "trendline": 376.42,
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.69,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -967,7 +957,7 @@
       "distance_pct": 56.08,
       "resistance_distance_pct": 1.86,
       "trendline": 169.27,
-      "volume_ratio": 0.86,
+      "volume_ratio": 0.92,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -979,7 +969,7 @@
       "distance_pct": 69.67,
       "resistance_distance_pct": 0.33,
       "trendline": 48.58,
-      "volume_ratio": 1.02,
+      "volume_ratio": 1.04,
       "signal": "NEAR RESISTANCE"
     },
     {
@@ -1075,7 +1065,7 @@
       "distance_pct": 2.57,
       "resistance_distance_pct": 9.3,
       "trendline": 15.17,
-      "volume_ratio": 1.9,
+      "volume_ratio": 1.91,
       "signal": "NONE"
     },
     {
@@ -1094,24 +1084,12 @@
       "ticker": "LRCX",
       "date": "2026-12-02",
       "close": 199.11,
-      "support": 193.74,
-      "resistance": 348.74,
-      "distance_pct": 2.77,
-      "resistance_distance_pct": 42.91,
-      "trendline": 287.82,
-      "volume_ratio": 0.77,
-      "signal": "NONE"
-    },
-    {
-      "ticker": "PFG",
-      "date": "2026-12-02",
-      "close": 109.03,
-      "support": 106.07,
-      "resistance": 120.15,
-      "distance_pct": 2.79,
-      "resistance_distance_pct": 9.26,
-      "trendline": 112.81,
-      "volume_ratio": 1.14,
+      "support": 193.43,
+      "resistance": 348.18,
+      "distance_pct": 2.94,
+      "resistance_distance_pct": 42.81,
+      "trendline": 287.37,
+      "volume_ratio": 0.78,
       "signal": "NONE"
     },
     {
@@ -1135,7 +1113,7 @@
       "distance_pct": 3.04,
       "resistance_distance_pct": 4.0,
       "trendline": 915.85,
-      "volume_ratio": 0.8,
+      "volume_ratio": 0.82,
       "signal": "NONE"
     },
     {
@@ -1175,6 +1153,18 @@
       "signal": "NONE"
     },
     {
+      "ticker": "PFG",
+      "date": "2026-12-02",
+      "close": 109.03,
+      "support": 105.25,
+      "resistance": 119.22,
+      "distance_pct": 3.59,
+      "resistance_distance_pct": 8.55,
+      "trendline": 111.94,
+      "volume_ratio": 1.14,
+      "signal": "NONE"
+    },
+    {
       "ticker": "PLD",
       "date": "2026-12-02",
       "close": 127.99,
@@ -1208,18 +1198,6 @@
       "resistance_distance_pct": 17.69,
       "trendline": 33.35,
       "volume_ratio": 0.79,
-      "signal": "NONE"
-    },
-    {
-      "ticker": "HAL",
-      "date": "2026-12-02",
-      "close": 32.26,
-      "support": 31.05,
-      "resistance": 36.03,
-      "distance_pct": 3.9,
-      "resistance_distance_pct": 10.47,
-      "trendline": 31.67,
-      "volume_ratio": 0.93,
       "signal": "NONE"
     },
     {
@@ -1271,6 +1249,18 @@
       "signal": "NONE"
     },
     {
+      "ticker": "HAL",
+      "date": "2026-12-02",
+      "close": 32.26,
+      "support": 30.89,
+      "resistance": 35.85,
+      "distance_pct": 4.44,
+      "resistance_distance_pct": 10.01,
+      "trendline": 31.51,
+      "volume_ratio": 1.18,
+      "signal": "NONE"
+    },
+    {
       "ticker": "HSY",
       "date": "2026-12-02",
       "close": 177.96,
@@ -1291,7 +1281,7 @@
       "distance_pct": 4.57,
       "resistance_distance_pct": 26.46,
       "trendline": 230.43,
-      "volume_ratio": 0.95,
+      "volume_ratio": 0.98,
       "signal": "NONE"
     },
     {
@@ -1375,7 +1365,7 @@
       "distance_pct": 4.88,
       "resistance_distance_pct": 34.5,
       "trendline": 185.1,
-      "volume_ratio": 0.75,
+      "volume_ratio": 0.81,
       "signal": "NONE"
     },
     {
@@ -1387,7 +1377,7 @@
       "distance_pct": 5.0,
       "resistance_distance_pct": 39.38,
       "trendline": 541.28,
-      "volume_ratio": 0.78,
+      "volume_ratio": 0.79,
       "signal": "NONE"
     },
     {
@@ -1411,7 +1401,7 @@
       "distance_pct": 5.24,
       "resistance_distance_pct": 16.25,
       "trendline": 95.77,
-      "volume_ratio": 1.36,
+      "volume_ratio": 1.44,
       "signal": "NONE"
     },
     {
@@ -1483,7 +1473,7 @@
       "distance_pct": 5.81,
       "resistance_distance_pct": 10.96,
       "trendline": 467.37,
-      "volume_ratio": 0.52,
+      "volume_ratio": 0.54,
       "signal": "NONE"
     },
     {
@@ -1495,7 +1485,7 @@
       "distance_pct": 5.85,
       "resistance_distance_pct": 9.73,
       "trendline": 318.68,
-      "volume_ratio": 0.73,
+      "volume_ratio": 0.89,
       "signal": "NONE"
     },
     {
@@ -1543,7 +1533,7 @@
       "distance_pct": 6.03,
       "resistance_distance_pct": 4.88,
       "trendline": 71.46,
-      "volume_ratio": 0.93,
+      "volume_ratio": 1.03,
       "signal": "NONE"
     },
     {
@@ -1615,19 +1605,19 @@
       "distance_pct": 6.38,
       "resistance_distance_pct": 19.86,
       "trendline": 343.94,
-      "volume_ratio": 0.79,
+      "volume_ratio": 0.8,
       "signal": "NONE"
     },
     {
       "ticker": "ODFL",
       "date": "2026-12-02",
       "close": 184.07,
-      "support": 172.82,
-      "resistance": 235.64,
-      "distance_pct": 6.51,
-      "resistance_distance_pct": 21.88,
-      "trendline": 292.02,
-      "volume_ratio": 0.59,
+      "support": 172.55,
+      "resistance": 235.26,
+      "distance_pct": 6.68,
+      "resistance_distance_pct": 21.76,
+      "trendline": 291.56,
+      "volume_ratio": 0.65,
       "signal": "NONE"
     },
     {
@@ -1651,7 +1641,7 @@
       "distance_pct": 6.85,
       "resistance_distance_pct": 6.86,
       "trendline": 315.67,
-      "volume_ratio": 1.28,
+      "volume_ratio": 1.41,
       "signal": "NONE"
     },
     {
@@ -1747,7 +1737,7 @@
       "distance_pct": 7.31,
       "resistance_distance_pct": 19.92,
       "trendline": 349.57,
-      "volume_ratio": 0.9,
+      "volume_ratio": 0.91,
       "signal": "NONE"
     },
     {
@@ -1783,7 +1773,7 @@
       "distance_pct": 8.74,
       "resistance_distance_pct": 2.51,
       "trendline": 145.56,
-      "volume_ratio": 0.72,
+      "volume_ratio": 0.79,
       "signal": "NONE"
     },
     {
@@ -1807,7 +1797,7 @@
       "distance_pct": 9.21,
       "resistance_distance_pct": 6.67,
       "trendline": 228.19,
-      "volume_ratio": 0.97,
+      "volume_ratio": 0.99,
       "signal": "NONE"
     },
     {
@@ -1831,7 +1821,7 @@
       "distance_pct": 9.24,
       "resistance_distance_pct": 9.64,
       "trendline": 119.53,
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.62,
       "signal": "NONE"
     },
     {
@@ -1855,7 +1845,7 @@
       "distance_pct": 9.4,
       "resistance_distance_pct": 5.43,
       "trendline": 111.6,
-      "volume_ratio": 1.04,
+      "volume_ratio": 1.06,
       "signal": "NONE"
     },
     {
@@ -1903,7 +1893,7 @@
       "distance_pct": 9.86,
       "resistance_distance_pct": 4.34,
       "trendline": 244.45,
-      "volume_ratio": 0.91,
+      "volume_ratio": 0.93,
       "signal": "NONE"
     },
     {
@@ -1927,7 +1917,7 @@
       "distance_pct": 10.02,
       "resistance_distance_pct": 40.01,
       "trendline": 618.38,
-      "volume_ratio": 1.41,
+      "volume_ratio": 1.44,
       "signal": "NONE"
     },
     {
@@ -1963,7 +1953,7 @@
       "distance_pct": 10.24,
       "resistance_distance_pct": 33.78,
       "trendline": 167.03,
-      "volume_ratio": 0.99,
+      "volume_ratio": 1.0,
       "signal": "NONE"
     },
     {
@@ -1975,7 +1965,7 @@
       "distance_pct": 10.27,
       "resistance_distance_pct": 5.43,
       "trendline": 99.85,
-      "volume_ratio": 0.79,
+      "volume_ratio": 0.82,
       "signal": "NONE"
     },
     {
@@ -1987,7 +1977,7 @@
       "distance_pct": 10.34,
       "resistance_distance_pct": 5.85,
       "trendline": 91.83,
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.08,
       "signal": "NONE"
     },
     {
@@ -1999,7 +1989,7 @@
       "distance_pct": 10.6,
       "resistance_distance_pct": 39.18,
       "trendline": 70.57,
-      "volume_ratio": 1.02,
+      "volume_ratio": 1.09,
       "signal": "NONE"
     },
     {
@@ -2011,7 +2001,7 @@
       "distance_pct": 10.71,
       "resistance_distance_pct": 4.56,
       "trendline": 240.99,
-      "volume_ratio": 1.17,
+      "volume_ratio": 1.19,
       "signal": "NONE"
     },
     {
@@ -2059,7 +2049,7 @@
       "distance_pct": 10.83,
       "resistance_distance_pct": 53.55,
       "trendline": 157.44,
-      "volume_ratio": 0.91,
+      "volume_ratio": 0.99,
       "signal": "NONE"
     },
     {
@@ -2071,7 +2061,7 @@
       "distance_pct": 10.99,
       "resistance_distance_pct": 8.31,
       "trendline": 148.26,
-      "volume_ratio": 0.52,
+      "volume_ratio": 0.56,
       "signal": "NONE"
     },
     {
@@ -2083,7 +2073,7 @@
       "distance_pct": 11.03,
       "resistance_distance_pct": 16.77,
       "trendline": 345.31,
-      "volume_ratio": 1.64,
+      "volume_ratio": 1.69,
       "signal": "NONE"
     },
     {
@@ -2095,7 +2085,7 @@
       "distance_pct": 11.07,
       "resistance_distance_pct": 6.58,
       "trendline": 979.39,
-      "volume_ratio": 0.73,
+      "volume_ratio": 0.84,
       "signal": "NONE"
     },
     {
@@ -2119,7 +2109,7 @@
       "distance_pct": 11.22,
       "resistance_distance_pct": 3.74,
       "trendline": 317.91,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.93,
       "signal": "NONE"
     },
     {
@@ -2143,7 +2133,7 @@
       "distance_pct": 11.42,
       "resistance_distance_pct": 58.86,
       "trendline": 132.52,
-      "volume_ratio": 0.7,
+      "volume_ratio": 0.73,
       "signal": "NONE"
     },
     {
@@ -2167,7 +2157,7 @@
       "distance_pct": 11.61,
       "resistance_distance_pct": 4.14,
       "trendline": 73.36,
-      "volume_ratio": 0.88,
+      "volume_ratio": 0.89,
       "signal": "NONE"
     },
     {
@@ -2179,7 +2169,7 @@
       "distance_pct": 11.62,
       "resistance_distance_pct": 10.79,
       "trendline": 61.64,
-      "volume_ratio": 0.46,
+      "volume_ratio": 0.53,
       "signal": "NONE"
     },
     {
@@ -2215,7 +2205,7 @@
       "distance_pct": 11.74,
       "resistance_distance_pct": 5.52,
       "trendline": 341.9,
-      "volume_ratio": 0.96,
+      "volume_ratio": 0.98,
       "signal": "NONE"
     },
     {
@@ -2227,7 +2217,7 @@
       "distance_pct": 11.81,
       "resistance_distance_pct": 5.79,
       "trendline": 150.85,
-      "volume_ratio": 1.01,
+      "volume_ratio": 1.02,
       "signal": "NONE"
     },
     {
@@ -2251,7 +2241,7 @@
       "distance_pct": 11.95,
       "resistance_distance_pct": 12.59,
       "trendline": 207.64,
-      "volume_ratio": 1.21,
+      "volume_ratio": 1.26,
       "signal": "NONE"
     },
     {
@@ -2359,7 +2349,7 @@
       "distance_pct": 12.28,
       "resistance_distance_pct": 20.58,
       "trendline": 100.4,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.78,
       "signal": "NONE"
     },
     {
@@ -2407,7 +2397,7 @@
       "distance_pct": 12.62,
       "resistance_distance_pct": 11.71,
       "trendline": 177.24,
-      "volume_ratio": 1.22,
+      "volume_ratio": 1.25,
       "signal": "NONE"
     },
     {
@@ -2443,7 +2433,7 @@
       "distance_pct": 12.87,
       "resistance_distance_pct": 19.76,
       "trendline": 22.73,
-      "volume_ratio": 0.75,
+      "volume_ratio": 0.76,
       "signal": "NONE"
     },
     {
@@ -2491,7 +2481,7 @@
       "distance_pct": 13.15,
       "resistance_distance_pct": 5.69,
       "trendline": 118.06,
-      "volume_ratio": 0.75,
+      "volume_ratio": 0.77,
       "signal": "NONE"
     },
     {
@@ -2635,7 +2625,7 @@
       "distance_pct": 14.12,
       "resistance_distance_pct": 13.54,
       "trendline": 137.7,
-      "volume_ratio": 2.2,
+      "volume_ratio": 2.21,
       "signal": "NONE"
     },
     {
@@ -2779,7 +2769,7 @@
       "distance_pct": 15.32,
       "resistance_distance_pct": 14.22,
       "trendline": null,
-      "volume_ratio": 1.8,
+      "volume_ratio": 1.82,
       "signal": "NONE"
     },
     {
@@ -2804,18 +2794,6 @@
       "resistance_distance_pct": 2.56,
       "trendline": 68.71,
       "volume_ratio": 0.82,
-      "signal": "NONE"
-    },
-    {
-      "ticker": "GS",
-      "date": "2026-12-02",
-      "close": 846.95,
-      "support": 732.6,
-      "resistance": 1133.94,
-      "distance_pct": 15.61,
-      "resistance_distance_pct": 25.31,
-      "trendline": 1149.77,
-      "volume_ratio": 0.86,
       "signal": "NONE"
     },
     {
@@ -2863,7 +2841,19 @@
       "distance_pct": 16.21,
       "resistance_distance_pct": 8.61,
       "trendline": 272.07,
-      "volume_ratio": 1.14,
+      "volume_ratio": 1.15,
+      "signal": "NONE"
+    },
+    {
+      "ticker": "GS",
+      "date": "2026-12-02",
+      "close": 846.95,
+      "support": 728.28,
+      "resistance": 1127.26,
+      "distance_pct": 16.29,
+      "resistance_distance_pct": 24.87,
+      "trendline": 1142.99,
+      "volume_ratio": 0.89,
       "signal": "NONE"
     },
     {
@@ -2875,7 +2865,7 @@
       "distance_pct": 16.34,
       "resistance_distance_pct": 24.89,
       "trendline": 26.42,
-      "volume_ratio": 1.76,
+      "volume_ratio": 1.81,
       "signal": "NONE"
     },
     {
@@ -2899,7 +2889,7 @@
       "distance_pct": 16.4,
       "resistance_distance_pct": 12.64,
       "trendline": 432.82,
-      "volume_ratio": 0.57,
+      "volume_ratio": 0.58,
       "signal": "NONE"
     },
     {
@@ -2959,7 +2949,7 @@
       "distance_pct": 16.85,
       "resistance_distance_pct": 20.15,
       "trendline": 484.95,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.96,
       "signal": "NONE"
     },
     {
@@ -2971,7 +2961,7 @@
       "distance_pct": 16.91,
       "resistance_distance_pct": null,
       "trendline": 57.35,
-      "volume_ratio": 0.56,
+      "volume_ratio": 0.58,
       "signal": "NONE"
     },
     {
@@ -3031,7 +3021,7 @@
       "distance_pct": 17.19,
       "resistance_distance_pct": 38.74,
       "trendline": 244.74,
-      "volume_ratio": 0.76,
+      "volume_ratio": 0.77,
       "signal": "NONE"
     },
     {
@@ -3043,7 +3033,7 @@
       "distance_pct": 17.36,
       "resistance_distance_pct": 5.24,
       "trendline": 86.58,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.78,
       "signal": "NONE"
     },
     {
@@ -3055,7 +3045,7 @@
       "distance_pct": 17.42,
       "resistance_distance_pct": 2.78,
       "trendline": 27.03,
-      "volume_ratio": 0.88,
+      "volume_ratio": 0.9,
       "signal": "NONE"
     },
     {
@@ -3079,7 +3069,7 @@
       "distance_pct": 17.71,
       "resistance_distance_pct": 17.6,
       "trendline": 857.05,
-      "volume_ratio": 0.79,
+      "volume_ratio": 0.96,
       "signal": "NONE"
     },
     {
@@ -3103,7 +3093,7 @@
       "distance_pct": 17.86,
       "resistance_distance_pct": 28.03,
       "trendline": 258.46,
-      "volume_ratio": 2.0,
+      "volume_ratio": 2.13,
       "signal": "NONE"
     },
     {
@@ -3143,18 +3133,6 @@
       "signal": "NONE"
     },
     {
-      "ticker": "AES",
-      "date": "2026-12-01",
-      "close": 15.04,
-      "support": 12.74,
-      "resistance": 17.03,
-      "distance_pct": 18.08,
-      "resistance_distance_pct": 11.67,
-      "trendline": 15.21,
-      "volume_ratio": 5.04,
-      "signal": "NONE"
-    },
-    {
       "ticker": "IFF",
       "date": "2026-12-02",
       "close": 84.1,
@@ -3187,7 +3165,7 @@
       "distance_pct": 18.32,
       "resistance_distance_pct": 7.64,
       "trendline": 432.11,
-      "volume_ratio": 0.63,
+      "volume_ratio": 0.64,
       "signal": "NONE"
     },
     {
@@ -3271,7 +3249,7 @@
       "distance_pct": 18.81,
       "resistance_distance_pct": 10.5,
       "trendline": 105.76,
-      "volume_ratio": 0.48,
+      "volume_ratio": 0.49,
       "signal": "NONE"
     },
     {
@@ -3283,7 +3261,7 @@
       "distance_pct": 18.91,
       "resistance_distance_pct": 3.53,
       "trendline": 26.57,
-      "volume_ratio": 1.46,
+      "volume_ratio": 1.74,
       "signal": "NONE"
     },
     {
@@ -3307,7 +3285,7 @@
       "distance_pct": 19.14,
       "resistance_distance_pct": 19.41,
       "trendline": 29.46,
-      "volume_ratio": 0.86,
+      "volume_ratio": 0.87,
       "signal": "NONE"
     },
     {
@@ -3331,7 +3309,7 @@
       "distance_pct": 19.5,
       "resistance_distance_pct": 23.74,
       "trendline": 343.16,
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.63,
       "signal": "NONE"
     },
     {
@@ -3355,7 +3333,7 @@
       "distance_pct": 19.93,
       "resistance_distance_pct": 3.7,
       "trendline": 109.48,
-      "volume_ratio": 0.87,
+      "volume_ratio": 0.9,
       "signal": "NONE"
     },
     {
@@ -3439,7 +3417,7 @@
       "distance_pct": 20.85,
       "resistance_distance_pct": 2.2,
       "trendline": 207.74,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.85,
       "signal": "NONE"
     },
     {
@@ -3451,7 +3429,7 @@
       "distance_pct": 21.0,
       "resistance_distance_pct": null,
       "trendline": 135.01,
-      "volume_ratio": 0.92,
+      "volume_ratio": 1.23,
       "signal": "NONE"
     },
     {
@@ -3539,18 +3517,6 @@
       "signal": "NONE"
     },
     {
-      "ticker": "AVY",
-      "date": "2026-12-02",
-      "close": 185.15,
-      "support": 152.29,
-      "resistance": 195.75,
-      "distance_pct": 21.58,
-      "resistance_distance_pct": 5.41,
-      "trendline": 188.65,
-      "volume_ratio": 0.81,
-      "signal": "NONE"
-    },
-    {
       "ticker": "WRB",
       "date": "2026-12-02",
       "close": 77.34,
@@ -3607,7 +3573,7 @@
       "distance_pct": 21.81,
       "resistance_distance_pct": 21.87,
       "trendline": 221.23,
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.97,
       "signal": "NONE"
     },
     {
@@ -3632,6 +3598,18 @@
       "resistance_distance_pct": 2.31,
       "trendline": 228.99,
       "volume_ratio": 0.51,
+      "signal": "NONE"
+    },
+    {
+      "ticker": "AVY",
+      "date": "2026-12-02",
+      "close": 185.15,
+      "support": 151.47,
+      "resistance": 194.69,
+      "distance_pct": 22.23,
+      "resistance_distance_pct": 4.9,
+      "trendline": 187.63,
+      "volume_ratio": 1.01,
       "signal": "NONE"
     },
     {
@@ -3667,7 +3645,7 @@
       "distance_pct": 22.56,
       "resistance_distance_pct": 19.01,
       "trendline": 204.5,
-      "volume_ratio": 0.92,
+      "volume_ratio": 1.0,
       "signal": "NONE"
     },
     {
@@ -3691,7 +3669,7 @@
       "distance_pct": 22.68,
       "resistance_distance_pct": null,
       "trendline": 280.9,
-      "volume_ratio": 0.75,
+      "volume_ratio": 0.76,
       "signal": "NONE"
     },
     {
@@ -3703,7 +3681,7 @@
       "distance_pct": 22.74,
       "resistance_distance_pct": 61.01,
       "trendline": 27.26,
-      "volume_ratio": 1.35,
+      "volume_ratio": 1.42,
       "signal": "NONE"
     },
     {
@@ -3727,7 +3705,7 @@
       "distance_pct": 23.23,
       "resistance_distance_pct": 5.73,
       "trendline": 104.76,
-      "volume_ratio": 1.23,
+      "volume_ratio": 1.27,
       "signal": "NONE"
     },
     {
@@ -3739,7 +3717,7 @@
       "distance_pct": 23.31,
       "resistance_distance_pct": 6.09,
       "trendline": 295.12,
-      "volume_ratio": 1.82,
+      "volume_ratio": 1.85,
       "signal": "NONE"
     },
     {
@@ -3763,7 +3741,7 @@
       "distance_pct": 23.63,
       "resistance_distance_pct": 2.73,
       "trendline": 181.7,
-      "volume_ratio": 0.69,
+      "volume_ratio": 0.71,
       "signal": "NONE"
     },
     {
@@ -3787,7 +3765,7 @@
       "distance_pct": 23.88,
       "resistance_distance_pct": 13.07,
       "trendline": 575.37,
-      "volume_ratio": 0.7,
+      "volume_ratio": 0.72,
       "signal": "NONE"
     },
     {
@@ -3811,7 +3789,7 @@
       "distance_pct": 24.41,
       "resistance_distance_pct": 3.98,
       "trendline": 257.11,
-      "volume_ratio": 1.54,
+      "volume_ratio": 1.56,
       "signal": "NONE"
     },
     {
@@ -3835,7 +3813,7 @@
       "distance_pct": 24.41,
       "resistance_distance_pct": 7.12,
       "trendline": 503.02,
-      "volume_ratio": 0.73,
+      "volume_ratio": 0.74,
       "signal": "NONE"
     },
     {
@@ -3847,7 +3825,7 @@
       "distance_pct": 24.72,
       "resistance_distance_pct": 27.46,
       "trendline": 284.15,
-      "volume_ratio": 0.67,
+      "volume_ratio": 0.7,
       "signal": "NONE"
     },
     {
@@ -3895,7 +3873,7 @@
       "distance_pct": 25.56,
       "resistance_distance_pct": 10.12,
       "trendline": 392.84,
-      "volume_ratio": 0.72,
+      "volume_ratio": 0.73,
       "signal": "NONE"
     },
     {
@@ -3931,7 +3909,7 @@
       "distance_pct": 26.38,
       "resistance_distance_pct": null,
       "trendline": 1330.61,
-      "volume_ratio": 0.86,
+      "volume_ratio": 0.87,
       "signal": "NONE"
     },
     {
@@ -3955,7 +3933,7 @@
       "distance_pct": 26.74,
       "resistance_distance_pct": null,
       "trendline": 292.53,
-      "volume_ratio": 0.88,
+      "volume_ratio": 1.04,
       "signal": "NONE"
     },
     {
@@ -4003,7 +3981,7 @@
       "distance_pct": 27.31,
       "resistance_distance_pct": null,
       "trendline": 144.15,
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.92,
       "signal": "NONE"
     },
     {
@@ -4063,7 +4041,7 @@
       "distance_pct": 27.76,
       "resistance_distance_pct": 3.21,
       "trendline": 272.11,
-      "volume_ratio": 0.92,
+      "volume_ratio": 0.98,
       "signal": "NONE"
     },
     {
@@ -4099,7 +4077,7 @@
       "distance_pct": 28.19,
       "resistance_distance_pct": 4.68,
       "trendline": 243.31,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.78,
       "signal": "NONE"
     },
     {
@@ -4123,7 +4101,7 @@
       "distance_pct": 28.48,
       "resistance_distance_pct": 7.34,
       "trendline": 152.24,
-      "volume_ratio": 0.9,
+      "volume_ratio": 0.94,
       "signal": "NONE"
     },
     {
@@ -4147,7 +4125,7 @@
       "distance_pct": 28.75,
       "resistance_distance_pct": 6.43,
       "trendline": 79.79,
-      "volume_ratio": 0.92,
+      "volume_ratio": 1.03,
       "signal": "NONE"
     },
     {
@@ -4159,7 +4137,7 @@
       "distance_pct": 28.76,
       "resistance_distance_pct": 2.69,
       "trendline": 137.75,
-      "volume_ratio": 0.87,
+      "volume_ratio": 0.92,
       "signal": "NONE"
     },
     {
@@ -4231,7 +4209,7 @@
       "distance_pct": 29.96,
       "resistance_distance_pct": 3.63,
       "trendline": 67.81,
-      "volume_ratio": 0.45,
+      "volume_ratio": 0.55,
       "signal": "NONE"
     },
     {
@@ -4387,7 +4365,7 @@
       "distance_pct": 31.68,
       "resistance_distance_pct": 3.69,
       "trendline": 511.86,
-      "volume_ratio": 1.29,
+      "volume_ratio": 1.3,
       "signal": "NONE"
     },
     {
@@ -4411,7 +4389,7 @@
       "distance_pct": 32.29,
       "resistance_distance_pct": 22.75,
       "trendline": 308.85,
-      "volume_ratio": 0.73,
+      "volume_ratio": 0.97,
       "signal": "NONE"
     },
     {
@@ -4447,7 +4425,7 @@
       "distance_pct": 32.7,
       "resistance_distance_pct": null,
       "trendline": 94.29,
-      "volume_ratio": 1.2,
+      "volume_ratio": 1.21,
       "signal": "NONE"
     },
     {
@@ -4495,7 +4473,7 @@
       "distance_pct": 33.71,
       "resistance_distance_pct": 5.82,
       "trendline": 901.04,
-      "volume_ratio": 1.01,
+      "volume_ratio": 1.16,
       "signal": "NONE"
     },
     {
@@ -4519,7 +4497,7 @@
       "distance_pct": 34.43,
       "resistance_distance_pct": 28.84,
       "trendline": 337.5,
-      "volume_ratio": 0.68,
+      "volume_ratio": 0.69,
       "signal": "NONE"
     },
     {
@@ -4555,7 +4533,7 @@
       "distance_pct": 34.7,
       "resistance_distance_pct": 8.79,
       "trendline": 22.75,
-      "volume_ratio": 0.91,
+      "volume_ratio": 0.99,
       "signal": "NONE"
     },
     {
@@ -4591,7 +4569,7 @@
       "distance_pct": 35.76,
       "resistance_distance_pct": 13.19,
       "trendline": 941.27,
-      "volume_ratio": 0.76,
+      "volume_ratio": 0.78,
       "signal": "NONE"
     },
     {
@@ -4603,7 +4581,7 @@
       "distance_pct": 35.88,
       "resistance_distance_pct": 59.58,
       "trendline": 542.25,
-      "volume_ratio": 0.55,
+      "volume_ratio": 0.56,
       "signal": "NONE"
     },
     {
@@ -4639,7 +4617,7 @@
       "distance_pct": 36.66,
       "resistance_distance_pct": 14.5,
       "trendline": 143.13,
-      "volume_ratio": 0.65,
+      "volume_ratio": 0.74,
       "signal": "NONE"
     },
     {
@@ -4651,7 +4629,7 @@
       "distance_pct": 36.91,
       "resistance_distance_pct": 21.32,
       "trendline": 236.11,
-      "volume_ratio": 0.53,
+      "volume_ratio": 0.54,
       "signal": "NONE"
     },
     {
@@ -4723,7 +4701,7 @@
       "distance_pct": 38.45,
       "resistance_distance_pct": null,
       "trendline": 777.45,
-      "volume_ratio": 1.27,
+      "volume_ratio": 1.29,
       "signal": "NONE"
     },
     {
@@ -4735,7 +4713,7 @@
       "distance_pct": 39.29,
       "resistance_distance_pct": 2.12,
       "trendline": 161.56,
-      "volume_ratio": 0.69,
+      "volume_ratio": 0.73,
       "signal": "NONE"
     },
     {
@@ -4747,7 +4725,7 @@
       "distance_pct": 39.37,
       "resistance_distance_pct": 62.26,
       "trendline": 178.05,
-      "volume_ratio": 1.12,
+      "volume_ratio": 0.99,
       "signal": "NONE"
     },
     {
@@ -4795,7 +4773,7 @@
       "distance_pct": 40.72,
       "resistance_distance_pct": 6.29,
       "trendline": 1349.64,
-      "volume_ratio": 0.86,
+      "volume_ratio": 0.9,
       "signal": "NONE"
     },
     {
@@ -4927,7 +4905,7 @@
       "distance_pct": 44.12,
       "resistance_distance_pct": null,
       "trendline": 88.61,
-      "volume_ratio": 1.23,
+      "volume_ratio": 1.4,
       "signal": "NONE"
     },
     {
@@ -4963,7 +4941,7 @@
       "distance_pct": 45.09,
       "resistance_distance_pct": 4.72,
       "trendline": 163.33,
-      "volume_ratio": 1.13,
+      "volume_ratio": 1.35,
       "signal": "NONE"
     },
     {
@@ -5071,7 +5049,7 @@
       "distance_pct": 47.71,
       "resistance_distance_pct": 2.4,
       "trendline": 255.65,
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.73,
       "signal": "NONE"
     },
     {
@@ -5095,7 +5073,7 @@
       "distance_pct": 48.08,
       "resistance_distance_pct": 13.04,
       "trendline": 76.94,
-      "volume_ratio": 1.71,
+      "volume_ratio": 1.72,
       "signal": "NONE"
     },
     {
@@ -5107,7 +5085,7 @@
       "distance_pct": 49.0,
       "resistance_distance_pct": 4.81,
       "trendline": 151.66,
-      "volume_ratio": 0.49,
+      "volume_ratio": 0.52,
       "signal": "NONE"
     },
     {
@@ -5191,7 +5169,7 @@
       "distance_pct": 51.01,
       "resistance_distance_pct": null,
       "trendline": 152.89,
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.12,
       "signal": "NONE"
     },
     {
@@ -5203,7 +5181,7 @@
       "distance_pct": 52.2,
       "resistance_distance_pct": 8.04,
       "trendline": 229.17,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.86,
       "signal": "NONE"
     },
     {
@@ -5215,7 +5193,7 @@
       "distance_pct": 53.76,
       "resistance_distance_pct": null,
       "trendline": 316.61,
-      "volume_ratio": 1.48,
+      "volume_ratio": 1.51,
       "signal": "NONE"
     },
     {
@@ -5227,7 +5205,7 @@
       "distance_pct": 53.96,
       "resistance_distance_pct": null,
       "trendline": 619.75,
-      "volume_ratio": 1.06,
+      "volume_ratio": 1.09,
       "signal": "NONE"
     },
     {
@@ -5251,7 +5229,7 @@
       "distance_pct": 54.44,
       "resistance_distance_pct": 22.42,
       "trendline": 280.73,
-      "volume_ratio": 0.95,
+      "volume_ratio": 1.04,
       "signal": "NONE"
     },
     {
@@ -5335,7 +5313,7 @@
       "distance_pct": 57.34,
       "resistance_distance_pct": null,
       "trendline": 333.31,
-      "volume_ratio": 1.36,
+      "volume_ratio": 1.38,
       "signal": "NONE"
     },
     {
@@ -5347,7 +5325,7 @@
       "distance_pct": 57.78,
       "resistance_distance_pct": 15.42,
       "trendline": 448.62,
-      "volume_ratio": 0.42,
+      "volume_ratio": 0.44,
       "signal": "NONE"
     },
     {
@@ -5387,18 +5365,6 @@
       "signal": "NONE"
     },
     {
-      "ticker": "SLB",
-      "date": "2026-12-02",
-      "close": 49.91,
-      "support": 31.13,
-      "resistance": 54.6,
-      "distance_pct": 60.31,
-      "resistance_distance_pct": 8.59,
-      "trendline": 48.43,
-      "volume_ratio": 1.22,
-      "signal": "NONE"
-    },
-    {
       "ticker": "BEN",
       "date": "2026-12-02",
       "close": 34.7,
@@ -5411,6 +5377,18 @@
       "signal": "NONE"
     },
     {
+      "ticker": "SLB",
+      "date": "2026-12-02",
+      "close": 49.91,
+      "support": 30.95,
+      "resistance": 54.28,
+      "distance_pct": 61.27,
+      "resistance_distance_pct": 8.04,
+      "trendline": 48.14,
+      "volume_ratio": 1.22,
+      "signal": "NONE"
+    },
+    {
       "ticker": "CBOE",
       "date": "2026-12-02",
       "close": 368.84,
@@ -5419,7 +5397,7 @@
       "distance_pct": 61.84,
       "resistance_distance_pct": null,
       "trendline": 368.56,
-      "volume_ratio": 0.97,
+      "volume_ratio": 1.11,
       "signal": "NONE"
     },
     {
@@ -5479,7 +5457,7 @@
       "distance_pct": 68.31,
       "resistance_distance_pct": null,
       "trendline": 168.19,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.81,
       "signal": "NONE"
     },
     {
@@ -5515,7 +5493,7 @@
       "distance_pct": 71.1,
       "resistance_distance_pct": 8.22,
       "trendline": 136.94,
-      "volume_ratio": 0.81,
+      "volume_ratio": 0.83,
       "signal": "NONE"
     },
     {
@@ -5551,7 +5529,7 @@
       "distance_pct": 72.98,
       "resistance_distance_pct": 7.99,
       "trendline": 243.39,
-      "volume_ratio": 0.88,
+      "volume_ratio": 0.97,
       "signal": "NONE"
     },
     {
@@ -5563,7 +5541,7 @@
       "distance_pct": 73.19,
       "resistance_distance_pct": 36.49,
       "trendline": 399.59,
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.74,
       "signal": "NONE"
     },
     {
@@ -5582,12 +5560,12 @@
       "ticker": "NVDA",
       "date": "2026-12-02",
       "close": 151.72,
-      "support": 86.4,
-      "resistance": 235.25,
-      "distance_pct": 75.6,
-      "resistance_distance_pct": 35.51,
-      "trendline": 190.73,
-      "volume_ratio": 0.55,
+      "support": 86.26,
+      "resistance": 234.87,
+      "distance_pct": 75.88,
+      "resistance_distance_pct": 35.4,
+      "trendline": 190.42,
+      "volume_ratio": 0.56,
       "signal": "NONE"
     },
     {
@@ -5599,7 +5577,7 @@
       "distance_pct": 76.95,
       "resistance_distance_pct": 20.47,
       "trendline": 366.14,
-      "volume_ratio": 1.0,
+      "volume_ratio": 1.01,
       "signal": "NONE"
     },
     {
@@ -5635,7 +5613,7 @@
       "distance_pct": 85.02,
       "resistance_distance_pct": 48.62,
       "trendline": 770.34,
-      "volume_ratio": 0.77,
+      "volume_ratio": 0.79,
       "signal": "NONE"
     },
     {
@@ -5647,7 +5625,7 @@
       "distance_pct": 88.25,
       "resistance_distance_pct": 19.26,
       "trendline": 352.46,
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.85,
       "signal": "NONE"
     },
     {
@@ -5659,7 +5637,7 @@
       "distance_pct": 88.67,
       "resistance_distance_pct": null,
       "trendline": 404.94,
-      "volume_ratio": 1.22,
+      "volume_ratio": 1.23,
       "signal": "NONE"
     },
     {
@@ -5671,7 +5649,7 @@
       "distance_pct": 89.13,
       "resistance_distance_pct": 36.64,
       "trendline": 443.87,
-      "volume_ratio": 1.36,
+      "volume_ratio": 1.39,
       "signal": "NONE"
     },
     {
@@ -5695,7 +5673,7 @@
       "distance_pct": 90.96,
       "resistance_distance_pct": null,
       "trendline": 205.8,
-      "volume_ratio": 0.87,
+      "volume_ratio": 0.89,
       "signal": "NONE"
     },
     {
@@ -5719,7 +5697,7 @@
       "distance_pct": 97.62,
       "resistance_distance_pct": 25.0,
       "trendline": 218.79,
-      "volume_ratio": 0.81,
+      "volume_ratio": 0.87,
       "signal": "NONE"
     },
     {
@@ -5731,7 +5709,7 @@
       "distance_pct": 97.7,
       "resistance_distance_pct": 8.76,
       "trendline": 288.4,
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.83,
       "signal": "NONE"
     },
     {
@@ -5743,7 +5721,7 @@
       "distance_pct": 99.59,
       "resistance_distance_pct": null,
       "trendline": 1125.34,
-      "volume_ratio": 1.0,
+      "volume_ratio": 1.07,
       "signal": "NONE"
     },
     {
@@ -5767,7 +5745,7 @@
       "distance_pct": 107.07,
       "resistance_distance_pct": 48.9,
       "trendline": 296.47,
-      "volume_ratio": 1.49,
+      "volume_ratio": 1.5,
       "signal": "NONE"
     },
     {
@@ -5791,7 +5769,7 @@
       "distance_pct": 116.36,
       "resistance_distance_pct": null,
       "trendline": 150.61,
-      "volume_ratio": 1.21,
+      "volume_ratio": 1.22,
       "signal": "NONE"
     },
     {
@@ -5815,7 +5793,7 @@
       "distance_pct": 131.06,
       "resistance_distance_pct": 35.09,
       "trendline": 1182.05,
-      "volume_ratio": 0.85,
+      "volume_ratio": 0.86,
       "signal": "NONE"
     },
     {
@@ -5827,7 +5805,7 @@
       "distance_pct": 135.69,
       "resistance_distance_pct": 27.46,
       "trendline": 52.61,
-      "volume_ratio": 0.81,
+      "volume_ratio": 0.95,
       "signal": "NONE"
     },
     {
@@ -5911,7 +5889,7 @@
       "distance_pct": 197.68,
       "resistance_distance_pct": 25.32,
       "trendline": 283.97,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.84,
       "signal": "NONE"
     },
     {
@@ -5923,7 +5901,7 @@
       "distance_pct": 208.68,
       "resistance_distance_pct": 39.94,
       "trendline": 581.31,
-      "volume_ratio": 0.68,
+      "volume_ratio": 0.69,
       "signal": "NONE"
     },
     {
@@ -5995,7 +5973,7 @@
       "distance_pct": null,
       "resistance_distance_pct": 66.01,
       "trendline": 42.91,
-      "volume_ratio": 0.47,
+      "volume_ratio": 0.48,
       "signal": "NONE"
     },
     {
@@ -6007,7 +5985,7 @@
       "distance_pct": null,
       "resistance_distance_pct": 44.1,
       "trendline": 245.27,
-      "volume_ratio": 0.83,
+      "volume_ratio": 0.86,
       "signal": "NONE"
     },
     {
@@ -6031,7 +6009,7 @@
       "distance_pct": null,
       "resistance_distance_pct": 46.49,
       "trendline": 12.94,
-      "volume_ratio": 0.85,
+      "volume_ratio": 0.86,
       "signal": "NONE"
     }
   ]
