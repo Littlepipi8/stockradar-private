@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:47:32.029312+00:00",
+  "generated_at": "2027-01-02T07:22:47.247679+00:00",
   "universe_size": 503,
   "scanned": 502,
   "failed": [
@@ -1499,6 +1499,18 @@
       "signal": "NONE"
     },
     {
+      "ticker": "KDP",
+      "date": "2026-12-31",
+      "close": 33.01,
+      "support": 31.2,
+      "resistance": 34.26,
+      "distance_pct": 5.81,
+      "resistance_distance_pct": 3.66,
+      "trendline": 33.01,
+      "volume_ratio": 0.5,
+      "signal": "NONE"
+    },
+    {
       "ticker": "MNST",
       "date": "2026-12-31",
       "close": 43.85,
@@ -1556,18 +1568,6 @@
       "resistance_distance_pct": 8.98,
       "trendline": 106.06,
       "volume_ratio": 0.26,
-      "signal": "NONE"
-    },
-    {
-      "ticker": "KDP",
-      "date": "2026-12-31",
-      "close": 33.01,
-      "support": 31.09,
-      "resistance": 34.26,
-      "distance_pct": 6.16,
-      "resistance_distance_pct": 3.66,
-      "trendline": 33.01,
-      "volume_ratio": 0.5,
       "signal": "NONE"
     },
     {
@@ -3882,7 +3882,7 @@
       "resistance": 156.65,
       "distance_pct": 23.68,
       "resistance_distance_pct": 4.1,
-      "trendline": 152.46,
+      "trendline": 152.47,
       "volume_ratio": 1.02,
       "signal": "NONE"
     },
